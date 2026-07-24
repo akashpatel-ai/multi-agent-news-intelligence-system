@@ -1,0 +1,25 @@
+# Quillmatic Daily Brief — Personalized AI News Newsletter
+# Install with: pip install -r requirements.txt
+
+# ── Core LangChain ────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# Mistral ────────────────────────────────────
+langchain-mistralai
+
+# ── Search / Research Tool ────────────────────────────────────
+tavily-python
+
+# ── Streamlit UI ──────────────────────────────────────────────
+streamlit
+streamlit-extras
+
+# ── Data validation ───────────────────────────────────────────
+pydantic
+
+# ── Env variable management ───────────────────────────────────
+python-dotenv
+
