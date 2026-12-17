@@ -43,7 +43,7 @@ Each stage is a discrete LangChain/LangGraph component:
 ## Tech stack
 
 - [LangChain](https://python.langchain.com/) / [LangGraph](https://langchain-ai.github.io/langgraph/) — agent and chain orchestration
-- [Mistral AI](https://mistral.ai/) (`mistral-small-2506`) — LLM for agents and chains
+- [Google Gemini](https://ai.google.dev/) (`gemini-2.5-flash-lite`) — LLM for agents and chains
 - [Tavily](https://tavily.com/) — web search API
 - [Streamlit](https://streamlit.io/) — UI
 
@@ -62,7 +62,7 @@ Each stage is a discrete LangChain/LangGraph component:
    Create a `.env` file in the project root:
 
    ```env
-   MISTRAL_API_KEY=your_mistral_api_key
+   GOOGLE_API_KEY=your_google_api_key
    TAVILY_API_KEY=your_tavily_api_key
    ```
 

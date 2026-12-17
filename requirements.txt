@@ -7,8 +7,8 @@ langchain-core
 langchain-community
 langgraph
 
-# Mistral ────────────────────────────────────
-langchain-mistralai
+# Google Gemini ──────────────────────────────
+langchain-google-genai
 
 # ── Search / Research Tool ────────────────────────────────────
 tavily-python

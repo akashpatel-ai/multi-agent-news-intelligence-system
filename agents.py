@@ -1,13 +1,13 @@
 # agents.py
 
 from langgraph.prebuilt import create_react_agent
-from langchain_mistralai import ChatMistralAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from tools import web_search
 from dotenv import load_dotenv
 load_dotenv()
 
 # ── Model setup ───────────────────────────────────────────────
-llm = ChatMistralAI(model_name="mistral-small-2506")
+llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash-lite")
 
 # ── Tech Agent ────────────────────────────────────────────────
 tech_agent = create_react_agent(
